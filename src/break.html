@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Take a Two-Minute Break</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="break-page">
+    <main class="break-shell">
+      <section class="breathing-scene" aria-labelledby="break-title">
+        <div class="sun" aria-hidden="true"></div>
+        <div class="breath-orbit" aria-hidden="true">
+          <div class="breath-circle"></div>
+        </div>
+
+        <div class="break-content">
+          <p class="eyebrow" id="blocked-site">Blocked site</p>
+          <h1 id="break-title">Pause for two minutes</h1>
+          <p id="breath-prompt" class="breath-prompt">Breathe in slowly.</p>
+          <p id="timer" class="timer" aria-live="polite">02:00</p>
+          <div class="progress-track" aria-hidden="true">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+          <p id="completion-message" class="completion-message" hidden>
+            This site is still blocked. Remove it from your blocklist when you intentionally want access again.
+          </p>
+          <button id="settings-button" type="button" class="ghost-button">Manage blocked sites</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="break.js"></script>
+  </body>
+</html>

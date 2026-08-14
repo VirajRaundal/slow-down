@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Slow down",
+  "description": "Block distracting websites and replace them with a two-minute mindful break.",
+  "version": "1.0.0",
+  "permissions": ["storage", "tabs", "webNavigation"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "src/background.js"
+  },
+  "options_page": "src/options.html",
+  "action": {
+    "default_title": "Slow down",
+    "default_popup": "src/options.html"
+  }
+}

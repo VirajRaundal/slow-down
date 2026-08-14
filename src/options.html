@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Slow down Settings</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="settings-page">
+    <main class="settings-shell">
+      <section class="settings-panel" aria-labelledby="settings-title">
+        <div>
+          <p class="eyebrow">Slow down</p>
+          <h1 id="settings-title">Blocked websites</h1>
+          <p class="muted">Add domains that should open a two-minute break instead.</p>
+        </div>
+
+        <form id="site-form" class="site-form">
+          <label for="site-input">Website domain</label>
+          <div class="input-row">
+            <input id="site-input" name="site" type="text" placeholder="instagram.com" autocomplete="off" required>
+            <button type="submit">Add</button>
+          </div>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+
+        <ul id="site-list" class="site-list" aria-label="Blocked websites"></ul>
+      </section>
+    </main>
+
+    <script src="options.js"></script>
+  </body>
+</html>
